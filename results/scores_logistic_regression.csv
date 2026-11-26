@@ -1,0 +1,2 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_accuracy_mean,cv_roc_auc_mean,fit_time_mean,score_time_mean
+logistic_regression,"{""clf__C"": 100.0}",0.5973782660853237,0.028764908318397155,0.5498327759197325,0.6551985661445764,0.8036934535958178,0.846340534726712,0.05825529098510742,0.03555741310119629

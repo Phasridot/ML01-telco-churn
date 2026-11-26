@@ -1,0 +1,2 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_accuracy_mean,cv_roc_auc_mean,fit_time_mean,score_time_mean
+dummy_most_frequent,{},0.0,0.0,0.0,0.0,0.7346467539058252,0.5,0.01752338409423828,0.019109487533569336
