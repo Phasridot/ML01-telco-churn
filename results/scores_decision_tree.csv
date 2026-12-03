@@ -1,0 +1,2 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_accuracy_mean,cv_roc_auc_mean,fit_time_mean,score_time_mean
+decision_tree,"{""clf__criterion"": ""entropy"", ""clf__max_depth"": 5, ""clf__min_samples_leaf"": 50, ""clf__min_samples_split"": 2}",0.5856576778700773,0.010115430941494193,0.5498327759197325,0.6301939155874162,0.7939312940405137,0.832530426921009,0.09904041290283203,0.08400397300720215
