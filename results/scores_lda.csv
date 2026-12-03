@@ -1,0 +1,2 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_accuracy_mean,cv_roc_auc_mean,fit_time_mean,score_time_mean
+lda,"{""clf__shrinkage"": ""auto"", ""clf__solver"": ""lsqr""}",0.5912317605088555,0.0285264202262272,0.5538461538461539,0.6352263005582266,0.796949728999639,0.839050853668336,0.021361875534057616,0.018410968780517577
