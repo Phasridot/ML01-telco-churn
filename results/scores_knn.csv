@@ -1,0 +1,2 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_accuracy_mean,cv_roc_auc_mean,fit_time_mean,score_time_mean
+knn,"{""clf__n_neighbors"": 51, ""clf__p"": 1, ""clf__weights"": ""uniform""}",0.6102963563848753,0.023651308148938576,0.5906354515050167,0.6324324940863842,0.799965642292132,0.8406368547341454,0.11231298446655273,0.8016493320465088
