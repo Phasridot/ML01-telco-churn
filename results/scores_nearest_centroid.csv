@@ -1,0 +1,2 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_accuracy_mean,cv_roc_auc_mean,fit_time_mean,score_time_mean
+nearest_centroid,{},0.6078505030462816,0.016421481753141974,0.8,0.49026448658507366,0.7261288792295048,0.829511362111829,0.041505050659179685,0.046191167831420896

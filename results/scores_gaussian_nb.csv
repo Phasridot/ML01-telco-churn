@@ -1,0 +1,2 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_accuracy_mean,cv_roc_auc_mean,fit_time_mean,score_time_mean
+gaussian_nb,"{""clf__var_smoothing"": 1e-09}",0.6231023173067156,0.020044492403024132,0.7852842809364549,0.5168019817947376,0.7479619417463488,0.8344048357747175,0.04009270668029785,0.037748861312866214
