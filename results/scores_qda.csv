@@ -1,0 +1,2 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_accuracy_mean,cv_roc_auc_mean,fit_time_mean,score_time_mean
+qda,"{""clf__reg_param"": 0.25}",0.6289005119668911,0.01865933105416872,0.7163879598662207,0.5607380786550252,0.7758265156398492,0.8410587441434355,0.042376708984375,0.03951859474182129
