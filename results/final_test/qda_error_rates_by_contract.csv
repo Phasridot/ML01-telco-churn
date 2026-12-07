@@ -1,0 +1,4 @@
+Contract,fp,n_non_churn,fn,n_churn,false_positive_rate,false_negative_rate
+Month-to-month,215,444,66,329,0.48423423423423423,0.2006079027355623
+One year,5,264,33,36,0.01893939393939394,0.9166666666666666
+Two year,0,327,9,9,0.0,1.0
