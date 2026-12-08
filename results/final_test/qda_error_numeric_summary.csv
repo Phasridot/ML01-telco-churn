@@ -1,0 +1,17 @@
+Groupe,Statistique,tenure,MonthlyCharges
+Faux positifs,count,220.0,220.0
+Faux positifs,25%,5.0,69.6375
+Faux positifs,50%,13.5,79.7
+Faux positifs,75%,24.0,90.8125
+Vrais négatifs,count,815.0,815.0
+Vrais négatifs,25%,24.0,20.65
+Vrais négatifs,50%,49.0,55.3
+Vrais négatifs,75%,64.0,84.2
+Faux négatifs,count,108.0,108.0
+Faux négatifs,25%,3.75,33.625
+Faux négatifs,50%,26.0,57.125
+Faux négatifs,75%,54.0,97.1375
+Vrais positifs,count,266.0,266.0
+Vrais positifs,25%,2.0,70.4875
+Vrais positifs,50%,6.0,79.25
+Vrais positifs,75%,17.0,90.3125

@@ -1,0 +1,42 @@
+{
+  "git_baseline": "f2898e9369c85515bc9ab5a02928163b6e2c6b57",
+  "git_head": "f2898e9369c85515bc9ab5a02928163b6e2c6b57",
+  "git_branch": "membre-c-final-evaluation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "jupyter_kernel": "ml01-telco-churn",
+  "common_version": "1.2",
+  "python": "3.14.7",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "ipykernel": "7.4.0",
+    "nbformat": "5.11.1",
+    "nbconvert": "7.17.2"
+  },
+  "model_path": "models/qda.joblib",
+  "model_sha256": "68e70b9080e0a69417dd03a2a0bffd3c97067e8a21782eae2b1ef4a69dd2723f",
+  "model_parameters": {
+    "covariance_estimator": null,
+    "priors": null,
+    "reg_param": 0.25,
+    "shrinkage": null,
+    "solver": "svd",
+    "store_covariance": false,
+    "tol": 0.0001
+  },
+  "positive_class": 1,
+  "evaluation_date": "2026-12-08",
+  "evaluation_time": "2026-12-08T05:08:44+08:00",
+  "evaluation_timezone": "Asia/Hong_Kong",
+  "data_path": "data/Telco-Customer-Churn.csv",
+  "data_sha256": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+  "test_size_fraction": 0.2,
+  "split_random_state": 42,
+  "test_samples": 1409,
+  "test_positive_samples": 374,
+  "test_negative_samples": 1035
+}
