@@ -16,7 +16,7 @@
   - 老年客户 41,7 %（vs 23,6 %）
   - churner 更低的 `tenure`（中位 10 月 vs 38）、更高的 `MonthlyCharges`（均值 74,4 vs 61,3）
   - `gender` 几乎无差异（26,9 % vs 26,2 %）
-- 详细见图与文字：`notebooks/EDA_Telco_Churn.ipynb`、`report/A-法语章节.md` §2。
+- 详细见图与文字：`notebooks/01_EDA.ipynb`、`report/A-法语章节.md` §2。
 
 ## 2. 数据清理建议
 
